@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="V.S Vishnu Ram — Personal Portfolio. Computer Science Engineering student specializing in full-stack development.">
+  <title>V.S Vishnu Ram | CSE Student & Full-Stack Developer</title>
+
+  <!-- Google Fonts: Poppins (headings) & Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="main-header">
+    <div class="container nav-container">
+      <a href="#hero" class="logo">
+        Vishnu<span class="logo-accent">.Ram</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mobile Menu Toggle Button (Hamburger) -->
+      <button class="hamburger" id="hamburger-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Menu -->
+  <nav class="mobile-nav" id="mobile-menu-overlay" aria-label="Mobile Navigation">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#experience" class="mobile-link">Experience</a></li>
+      <li><a href="#certifications" class="mobile-link">Certifications</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Hero / Header Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content fade-in-element">
+          <span class="badge">Welcome to my Portfolio</span>
+          <h1 class="hero-name">V.S Vishnu Ram</h1>
+          <p class="hero-title">CSE Student | Full-Stack Developer</p>
+          <p class="hero-college">Dhirajlal Gandhi College of Technology, Salem, Tamil Nadu</p>
+          <p class="hero-tagline">"Motivated Computer Science & Engineering student specializing in full-stack
+            development and problem-solving."</p>
+          <div class="hero-ctas">
+            <a href="assets/VishnuRam_Rsume.pdf" class="btn btn-primary" download="VishnuRam_Resume.pdf">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+              </svg>
+              Download Resume
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              Contact Me
+            </a>
+          </div>
+        </div>
+        <div class="hero-avatar-container fade-in-element">
+          <div class="avatar-glow"></div>
+          <img src="assets/avatar-placeholder.png" alt="V.S Vishnu Ram Avatar" class="hero-avatar">
+        </div>
+      </div>
+      <div class="hero-scroll-indicator">
+        <a href="#about" aria-label="Scroll down to About section">
+          <span class="mouse-icon">
+            <span class="mouse-wheel"></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section about-section bg-darker">
+      <div class="container">
+        <h2 class="section-title text-center">About Me</h2>
+        <div class="about-grid">
+          <div class="about-bio card fade-in-element">
+            <h3>Who I Am</h3>
+            <p class="lead-bio">"Motivated third-year Computer Science & Engineering student specializing in software
+              development, full-stack principles, and problem-solving. Experienced in building responsive web
+              applications and deploying tech projects. Adept at rapid learning and keen on contributing to innovative
+              team projects."</p>
+          </div>
+
+          <div class="about-education card fade-in-element">
+            <h3>Education</h3>
+            <div class="education-timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <h4 class="edu-degree">B.E. in Computer Science & Engineering (3rd Year)</h4>
+                <p class="edu-institution">Dhirajlal Gandhi College of Technology, Salem, Tamil Nadu</p>
+                <div class="edu-meta">
+                  <span class="edu-date">Batch 2022–2026</span>
+                  <span class="edu-grade">CGPA: 7.49</span>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <h4 class="edu-degree">Higher Secondary School (HSC)</h4>
+                <p class="edu-institution">Sonasun Hi-tech Matric Higher Secondary School, Salem</p>
+                <div class="edu-meta">
+                  <span class="edu-date">Completed 2022</span>
+                  <span class="edu-grade">Percentage: 70.17%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <h2 class="section-title text-center">My Skills</h2>
+        <div class="skills-grid">
+
+          <!-- Category 1: Languages -->
+          <div class="skill-category card fade-in-element">
+            <h3 class="category-heading">Programming Languages</h3>
+            <div class="skills-list">
+              <div class="skill-pill">
+                <img src="assets/icons/python.svg" alt="Python Icon" class="skill-icon">
+                <span>Python</span>
+              </div>
+              <div class="skill-pill">
+                <img src="assets/icons/java.svg" alt="Java Icon" class="skill-icon">
+                <span>Java</span>
+              </div>
+              <div class="skill-pill">
+                <img src="assets/icons/javascript.svg" alt="JavaScript Icon" class="skill-icon">
+                <span>JavaScript</span>
+              </div>
+              <div class="skill-pill">
+                <img src="assets/icons/cpp.svg" alt="C++ Icon" class="skill-icon">
+                <span>C++</span>
+              </div>
+              <div class="skill-pill">
+                <img src="assets/icons/sql.svg" alt="SQL Icon" class="skill-icon">
+                <span>SQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Web Tech -->
+          <div class="skill-category card fade-in-element">
+            <h3 class="category-heading">Web Technologies</h3>
+            <div class="skills-list">
+              <div class="skill-pill">
+                <img src="assets/icons/html5.svg" alt="HTML5 Icon" class="skill-icon">
+                <span>HTML5</span>
+              </div>
+              <div class="skill-pill">
+                <img src="assets/icons/css3.svg" alt="CSS3 Icon" class="skill-icon">
+                <span>CSS3</span>
+              </div>
+              <div class="skill-pill">
+                <img src="assets/icons/javascript.svg" alt="JavaScript Icon" class="skill-icon">
+                <span>JavaScript</span>
+              </div>
+              <div class="skill-pill">
+                <img src="assets/icons/react.svg" alt="React Icon" class="skill-icon">
+                <span>React Fundamentals</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Tools -->
+          <div class="skill-category card fade-in-element">
+            <h3 class="category-heading">Tools & Environment</h3>
+            <div class="skills-list">
+              <div class="skill-pill">
+                <img src="assets/icons/git.svg" alt="Git Icon" class="skill-icon">
+                <span>Git & GitHub</span>
+              </div>
+              <div class="skill-pill">
+                <img src="assets/icons/vscode.svg" alt="VS Code Icon" class="skill-icon">
+                <span>VS Code</span>
+              </div>
+              <div class="skill-pill">
+                <img src="assets/icons/linux.svg" alt="Linux Icon" class="skill-icon">
+                <span>Linux (Ubuntu)</span>
+              </div>
+              <div class="skill-pill">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" class="skill-icon">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                  <line x1="9" y1="3" x2="9" y2="21" />
+                  <line x1="15" y1="3" x2="15" y2="21" />
+                  <line x1="3" y1="9" x2="21" y2="9" />
+                  <line x1="3" y1="15" x2="21" y2="15" />
+                </svg>
+                <span>MS Office</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Core Competencies -->
+          <div class="skill-category card fade-in-element">
+            <h3 class="category-heading">Core Competencies</h3>
+            <div class="tags-list">
+              <span class="core-tag">Adaptability</span>
+              <span class="core-tag">Quick Learning</span>
+              <span class="core-tag">Self-Learning</span>
+              <span class="core-tag">Analytical Thinking</span>
+              <span class="core-tag">Technical Documentation</span>
+              <span class="core-tag">Effective Communication</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section bg-darker">
+      <div class="container">
+        <h2 class="section-title text-center">Projects</h2>
+        <p class="section-subtitle text-center">Fetched dynamically from database</p>
+
+        <div id="projects-container" class="projects-grid">
+          <!-- Loading skeleton will display here initially -->
+          <div class="project-skeleton card">
+            <div class="skeleton-title"></div>
+            <div class="skeleton-desc"></div>
+            <div class="skeleton-tags">
+              <span class="skeleton-tag"></span>
+              <span class="skeleton-tag"></span>
+            </div>
+            <div class="skeleton-btn"></div>
+          </div>
+          <div class="project-skeleton card">
+            <div class="skeleton-title"></div>
+            <div class="skeleton-desc"></div>
+            <div class="skeleton-tags">
+              <span class="skeleton-tag"></span>
+              <span class="skeleton-tag"></span>
+            </div>
+            <div class="skeleton-btn"></div>
+          </div>
+          <div class="project-skeleton card">
+            <div class="skeleton-title"></div>
+            <div class="skeleton-desc"></div>
+            <div class="skeleton-tags">
+              <span class="skeleton-tag"></span>
+              <span class="skeleton-tag"></span>
+            </div>
+            <div class="skeleton-btn"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        <h2 class="section-title text-center">Experience</h2>
+
+        <div class="experience-card card fade-in-element">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Full-Stack Development Intern</h3>
+              <h4 class="exp-company">Thiranex</h4>
+            </div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Completed 4 full-stack projects as part of the internship program.</li>
+            <li>Personal Portfolio Website — built with Node.js, Express, and MySQL, featuring a dynamic backend for
+              project data.</li>
+            <li>Task Management Application — a full-stack app for creating, tracking, and organizing tasks.</li>
+            <li>E-Commerce App — a full-stack shopping platform with product listings and cart functionality.</li>
+            <li>Blog Platform — a full-stack content publishing application.</li>
+          </ul>
+        </div>
+
+        <div class="experience-card card fade-in-element">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Frontend Development Intern</h3>
+              <h4 class="exp-company">CodeAlpha</h4>
+            </div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Built and deployed a Calculator web app covering basic arithmetic operations with a clean UI.</li>
+            <li>Built a responsive Image Gallery with filtering and lightbox-style viewing.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Certifications & Courses Section -->
+    <section id="certifications" class="section certifications-section bg-darker">
+      <div class="container">
+        <h2 class="section-title text-center">Certifications</h2>
+        <div class="certifications-grid">
+
+          <div class="cert-card card fade-in-element">
+            <div class="cert-icon-container">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cert-icon">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+              </svg>
+            </div>
+            <h3 class="cert-title">Diploma in Computer Applications (DCA)</h3>
+            <p class="cert-issuer">CCI Computer Education</p>
+            <p class="cert-desc">Covered computer fundamentals, MS Office applications, and structured data management
+              principles.</p>
+          </div>
+
+          <div class="cert-card card fade-in-element">
+            <div class="cert-icon-container">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cert-icon">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5zM6 12v5c0 2 2 3 6 3s6-1 6-3v-5" />
+              </svg>
+            </div>
+            <h3 class="cert-title">Diploma in Python Programming Language (DPPL)</h3>
+            <p class="cert-issuer">CCI Computer Education</p>
+            <p class="cert-desc">Acquired mastery in Python syntax, core data types, standard library functions,
+              modules, and built a final project.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Activities Section -->
+    <section id="additional" class="section additional-section">
+      <div class="container">
+        <h2 class="section-title text-center">Additional Activities</h2>
+        <div class="additional-grid">
+
+          <div class="additional-card card fade-in-element">
+            <h3>Languages</h3>
+            <ul class="additional-list">
+              <li><strong>Tamil:</strong> Native proficiency</li>
+              <li><strong>English:</strong> Advanced professional proficiency</li>
+              <li><strong>Telugu:</strong> Fluent conversational proficiency</li>
+            </ul>
+          </div>
+
+          <div class="additional-card card fade-in-element">
+            <h3>Hobbies</h3>
+            <ul class="additional-list">
+              <li><strong>Chess:</strong> Strategic thinking and pattern recognition</li>
+              <li><strong>Cooking:</strong> Exploring new culinary methods and processes</li>
+              <li><strong>Reading:</strong> Subscribed to various technical blogs and coding documentation</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section bg-darker">
+      <div class="container">
+        <h2 class="section-title text-center">Contact Me</h2>
+
+        <div class="contact-grid">
+
+          <!-- Contact Info -->
+          <div class="contact-info fade-in-element">
+            <h3>Get in Touch</h3>
+            <p class="contact-subtext">Have a question, an internship opportunity, or want to collaborate on a project?
+              Feel free to reach out!</p>
+
+            <div class="info-list">
+              <a href="mailto:vishnuramsurendran510@gmail.com" class="info-item">
+                <div class="info-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="info-label">Email</span>
+                  <span class="info-value">vishnuramsurendran510@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="tel:9080034864" class="info-item">
+                <div class="info-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="info-label">Phone</span>
+                  <span class="info-value">9080034864</span>
+                </div>
+              </a>
+
+              <a href="https://github.com/vishnuram-cse" target="_blank" rel="noopener noreferrer" class="info-item">
+                <div class="info-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="info-label">GitHub</span>
+                  <span class="info-value">github.com/vishnuram-cse</span>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/vishnuram-surendran-40b589314" target="_blank"
+                rel="noopener noreferrer" class="info-item">
+                <div class="info-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                    <rect x="2" y="9" width="4" height="12" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="info-label">LinkedIn</span>
+                  <span class="info-value">linkedin.com/in/vishnuram-surendran-40b589314</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-container card fade-in-element">
+            <form id="portfolio-contact-form" novalidate>
+              <div class="form-group">
+                <label for="form-name">Name <span class="required">*</span></label>
+                <input type="text" id="form-name" name="name" placeholder="Your Name" required>
+                <span class="form-error" id="error-name"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="form-email">Email <span class="required">*</span></label>
+                <input type="email" id="form-email" name="email" placeholder="your.email@example.com" required>
+                <span class="form-error" id="error-email"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message">Message <span class="required">*</span></label>
+                <textarea id="form-message" name="message" rows="5" placeholder="How can I help you?"
+                  required></textarea>
+                <span class="form-error" id="error-message"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                <span id="submit-btn-text">Send Message</span>
+                <span class="btn-spinner hidden"></span>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Alert Notifications -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year">2026</span> V.S Vishnu Ram. All Rights Reserved.</p>
+      <div class="footer-socials">
+        <a href="mailto:vishnuramsurendran510@gmail.com" aria-label="Email Address">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </a>
+        <a href="https://github.com/vishnuram-cse" target="_blank" rel="noopener noreferrer"
+          aria-label="GitHub Profile">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/vishnuram-surendran-40b589314" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn Profile">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Frontend Logic Script -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
